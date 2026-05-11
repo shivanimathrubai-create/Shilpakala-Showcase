@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38548380466",
+    "project_id": "shilpakala-876cd",
+    "storage_bucket": "shilpakala-876cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38548380466:android:33cd730f5f915be33c552b",
+        "android_client_info": {
+          "package_name": "com.example.shilpakala1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDroIBFHia6Wq_bWjGZlEfV5q09zo1oBLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

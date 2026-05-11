@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/galleryButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Gallery"/>
+
+    <Button
+        android:id="@+id/timelineButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Timeline"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/heritageButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Heritage"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_margin="12dp"/>
+
+    <Button
+        android:id="@+id/inquiryButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Inquiry"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/cartButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Shopping Cart"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:layout_marginTop="12dp"/>
+</LinearLayout>
