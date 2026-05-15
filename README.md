@@ -40,36 +40,37 @@ It also includes basic e-commerce features like cart, checkout, and order tracki
 ---
 
 ##  Screenshots
+## 📸 Screenshots
 
-###  Home Screen
-![Home Screen](screenshots/home.jpeg)
+### 🏠 Home Screen
+![Home Screen](home.jpeg)
 
-###  Login Screen
-![Login Screen](screenshots/login.jpeg)
+### 🔐 Login Screen
+![Login Screen](login.jpeg)
 
-###  Gallery Screen
-![Gallery Screen](screenshots/gallery.jpeg)
+### 🖼 Gallery Screen
+![Gallery Screen](gallery.jpeg)
 
-###  Favorites Screen
-![Favorites Screen](screenshots/favorites.jpeg)
+### ❤️ Favorites Screen
+![Favorites Screen](favorites.jpeg)
 
-### Heritage Screen
-![Heritage Screen](screenshots/heritage.jpeg)
+### 🏛 Heritage Screen
+![Heritage Screen](heritage.jpeg)
 
-### Cart Screen
-![Cart Screen](screenshots/shopping_cart.jpeg)
+### 🛒 Cart Screen
+![Cart Screen](shopping_cart.jpeg)
 
-### Orders Screen
-![Orders Screen](screenshots/orders.jpeg)
+### 📦 Orders Screen
+![Orders Screen](orders.jpeg)
 
-###  Order Placed Screen
-![Order Placed](screenshots/orderplaced.jpeg)
+### ✅ Order Placed Screen
+![Order Placed](orderplaced.jpeg)
 
-###  Timeline Screen
-![Timeline Screen](screenshots/timeline.jpeg)
+### 🕰 Timeline Screen
+![Timeline Screen](timeline.jpeg)
 
-### Title Screen
-![Title Screen](screenshots/title.jpeg)
+### 🏷 Title Screen
+![Title Screen](title.jpeg)
 
 
 ##  Future Improvements
